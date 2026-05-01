@@ -1,0 +1,23 @@
+# Core
+fastapi
+uvicorn[standard]
+python-socketio[asgi]
+python-dotenv
+
+# Database
+pymongo
+motor
+
+# MongoDB ObjectId
+bson
+
+# ML
+torch
+numpy
+
+# Anthropic chatbot
+anthropic
+
+# Optional — only needed for /predict/frame (server-side MediaPipe)
+# opencv-python-headless
+# mediapipe

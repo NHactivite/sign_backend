@@ -1,0 +1,84 @@
+# =============================================================================
+# hastabani-backend .gitignore
+# =============================================================================
+
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# ── uv ────────────────────────────────────────────────────────────────────────
+.venv/
+.uv-cache/
+uv.lock          # commit this if you want reproducible installs; delete line if so
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+site-packages/
+pip-wheel-metadata/
+MANIFEST
+
+# ── ML Artifacts (large binaries — store in DVC / cloud) ─────────────────────
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.bin
+model.pt
+label_map.json   # remove if you want to commit the label map
+
+# ── Logs & Profiling ──────────────────────────────────────────────────────────
+*.log
+logs/
+*.prof
+*.lprof
+
+# ── Testing & Coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.xml
+
+# ── Type Checking ─────────────────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+.pyright/
+.ruff_cache/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+.dockerignore
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+tmp/
+temp/
+.cache/
